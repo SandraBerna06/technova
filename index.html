@@ -2,34 +2,34 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">  <!-- [25% Responsive] Viewport movil. El ancho fijo de este proyecto se justifica por el enunciado. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  <!-- [Responsive] Viewport movil. El ancho fijo de este proyecto se justifica por el enunciado. -->
     <meta name="description" content="TechNova: dispositivos y accesorios con diseño minimalista.">
     <meta name="keywords" content="tecnología, dispositivos, diseño, flexbox">
     <meta name="author" content="Sandra Berná Zaplana">
     <title>TechNova | Innovación y Diseño</title>
 
     <!-- Google Fonts (Inter) y Font Awesome (iconos) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">  <!-- [25% Tecnologias] preconnect: abre la conexion con Google Fonts antes de pedir la fuente. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">  <!-- [Tecnologias] preconnect: abre la conexion con Google Fonts antes de pedir la fuente. -->
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">  <!-- [25% Funcionalidades] Font Awesome por CDN para los iconos. -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">  <!-- [Funcionalidades] Font Awesome por CDN para los iconos. -->
 
     <!-- Normalize + CSS propio -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">  <!-- [25% Tecnologias] Normalize 8.0.1: unifica estilos entre navegadores antes de mi CSS. -->
-    <link rel="stylesheet" href="css/styles.css">  <!-- [25% Tecnologias] Hoja propia: todo el diseno esta aqui, sin framework CSS. -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">  <!-- [Tecnologias] Normalize 8.0.1: unifica estilos entre navegadores antes de mi CSS. -->
+    <link rel="stylesheet" href="css/styles.css">  <!-- [Tecnologias] Hoja propia: todo el diseno esta aqui, sin framework CSS. -->
 </head>
 <body>
-    <div class="wrapper" id="top">  <!-- [25% Funcionalidades] #top: destino del enlace Volver arriba. -->
+    <div class="wrapper" id="top">  <!-- [Funcionalidades] #top: destino del enlace Volver arriba. -->
 
-        <header class="header">  <!-- [25% Tecnologias] header semantico. -->
+        <header class="header">  <!-- [Tecnologias] header semantico. -->
             <a class="logo" href="#top"><i class="fa-solid fa-bolt"></i> TechNova</a>
 
-            <nav class="nav">  <!-- [25% Tecnologias] nav: menu principal. -->
+            <nav class="nav">  <!-- [Tecnologias] nav: menu principal. -->
                 <ul class="menu">
                     <li><a href="#inicio">Inicio</a></li>
                     <li>
                         <a href="#productos">Productos <i class="fa-solid fa-chevron-down"></i></a>
-                        <ul class="submenu">  <!-- [25% Funcionalidades] Submenu de Productos: se abre con :hover (styles.css:76). Riesgo: no responde a teclado. -->
+                        <ul class="submenu">  <!-- [Funcionalidades] Submenu de Productos: se abre con :hover (styles.css:76). Riesgo: no responde a teclado. -->
                             <li><a href="#productos">Dispositivos</a></li>
                             <li><a href="#productos">Accesorios</a></li>
                         </ul>
@@ -39,35 +39,35 @@
             </nav>
 
             <div class="header-icons">
-                <a href="#" aria-label="Buscar"><i class="fa-solid fa-magnifying-glass"></i></a>  <!-- [25% Usabilidad] aria-label en iconos sin texto: Buscar y Carrito. -->
+                <a href="#" aria-label="Buscar"><i class="fa-solid fa-magnifying-glass"></i></a>  <!-- [Usabilidad] aria-label en iconos sin texto: Buscar y Carrito. -->
                 <a href="#" aria-label="Carrito"><i class="fa-solid fa-bag-shopping"></i></a>
             </div>
         </header>
 
         <div class="content">
-            <main class="main">  <!-- [25% Tecnologias] main: contenido principal unico. -->
-                <section class="hero" id="inicio">  <!-- [25% Tecnologias] section con el unico h1 de la pagina. -->
+            <main class="main">  <!-- [Tecnologias] main: contenido principal unico. -->
+                <section class="hero" id="inicio">  <!-- [Tecnologias] section con el unico h1 de la pagina. -->
                     <h1>Innovación en cada detalle.</h1>
                     <p>Dispositivos diseñados para potenciar tu creatividad.</p>
                     <a href="#productos" class="btn">Comprar ahora</a>
                 </section>
 
                 <div class="cards" id="productos">
-                    <article class="card">  <!-- [25% Tecnologias] article por producto y un h2 por tarjeta. -->
+                    <article class="card">  <!-- [Tecnologias] article por producto y un h2 por tarjeta. -->
                         <img src="img/portatil.svg" alt="Ilustración de un portátil abierto">
                         <div class="card-text">
                             <h2>Rendimiento Pro</h2>
                             <p>El chip más avanzado para profesionales exigentes.</p>
                         </div>
                     </article>
-                    <article class="card">  <!-- [25% Tecnologias] Segundo article de producto. -->
+                    <article class="card">  <!-- [Tecnologias] Segundo article de producto. -->
                         <img src="img/telefono.svg" alt="Ilustración de un teléfono inteligente">
                         <div class="card-text">
                             <h2>Diseño Infinito</h2>
                             <p>Pantalla de borde a borde y estructura de titanio.</p>
                         </div>
                     </article>
-                    <article class="card">  <!-- [25% Tecnologias] Tercer article de producto. -->
+                    <article class="card">  <!-- [Tecnologias] Tercer article de producto. -->
                         <img src="img/reloj.svg" alt="Ilustración de un reloj inteligente">
                         <div class="card-text">
                             <h2>Salud Conectada</h2>
@@ -77,7 +77,7 @@
                 </div>
             </main>
 
-            <aside class="aside" id="noticias">  <!-- [25% Tecnologias] aside: noticias complementarias. -->
+            <aside class="aside" id="noticias">  <!-- [Tecnologias] aside: noticias complementarias. -->
                 <h3>Noticias</h3>
                 <ul>
                     <li><a href="#">Lanzamiento del nuevo OS 15</a></li>
@@ -87,7 +87,7 @@
             </aside>
         </div>
 
-        <footer class="footer">  <!-- [25% Tecnologias] footer semantico. -->
+        <footer class="footer">  <!-- [Tecnologias] footer semantico. -->
             <p>&copy; 2026 TechNova Inc.</p>
             <div class="social">
                 <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
@@ -99,28 +99,28 @@
     </div>
 
     <!-- Elemento fijo: esquina inferior derecha -->
-    <a href="#top" class="btn-top" aria-label="Volver arriba"><i class="fa-solid fa-arrow-up"></i></a>  <!-- [25% Funcionalidades] Elemento fijo: position:fixed en styles.css:151-164. -->
+    <a href="#top" class="btn-top" aria-label="Volver arriba"><i class="fa-solid fa-arrow-up"></i></a>  <!-- [Funcionalidades] Elemento fijo: position:fixed en styles.css:151-164. -->
 </body>
 </html>
 
 <!-- MAPA DE LA RUBRICA · technova/index.html
 ====================================================================
-25 % Tecnologias y calidad tecnica
+Tecnologias y calidad tecnica
   · HTML semantico: header 24, nav 27, main 48, section 49,
     article 56/63/70, aside 80 y footer 90.
   · Recursos externos: 12-18 (preconnect, Google Fonts, Font Awesome,
     Normalize) y 19 (CSS propio).
-25 % Funcionalidades y requisitos
+Funcionalidades y requisitos
   · Submenu de Productos: 31-35. Se abre con :hover (styles.css:76).
   · Elemento fijo Volver arriba: 101-102 (position:fixed en
     styles.css:151-164).
-25 % Estetica, usabilidad y responsive
+Estetica, usabilidad y responsive
   · Iconos con aria-label: 42-43 y 93-96.
   · Aviso: no hay media queries; el layout fijo se justifica por el
     enunciado. El responsive se demuestra en los proyectos 2, 3 y 4.
-10 % GitHub y documentacion
+GitHub y documentacion
   · index.html + css/styles.css + img/ + design.md + README.md.
-15 % Defensa y comprension
+Defensa y comprension
   · Ensenar la estructura semantica y saltar al CSS para explicar
     Flexbox. Tener abierto styles.css junto a este archivo.
 ====================================================================

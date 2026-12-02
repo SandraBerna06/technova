@@ -1,5 +1,5 @@
 /* 1. VARIABLES GLOBALES */
-:root {  /* [25% Tecnologias] :root con 9 tokens. Cambia --accent en DevTools y toda la pagina cambia. */
+:root {  /* [Tecnologias] :root con 9 tokens. Cambia --accent en DevTools y toda la pagina cambia. */
     --bg: #f5f5f7;
     --white: #ffffff;
     --text: #1d1d1f;
@@ -12,40 +12,40 @@
 }
 
 /* 2. RESET PROPIO (además de Normalize) */
-* { margin: 0; padding: 0; box-sizing: border-box; }  /* [25% Tecnologias] Reset propio + Normalize: box-sizing border-box. */
-html { scroll-behavior: smooth; }  /* [25% Estetica] scroll-behavior smooth: los enlaces internos se desplazan suavemente. */
+* { margin: 0; padding: 0; box-sizing: border-box; }  /* [Tecnologias] Reset propio + Normalize: box-sizing border-box. */
+html { scroll-behavior: smooth; }  /* [Estetica] scroll-behavior smooth: los enlaces internos se desplazan suavemente. */
 body { font-family: var(--font); background: var(--bg); color: var(--text); line-height: 1.5; }
 a { text-decoration: none; color: inherit; transition: all 0.3s ease; }
 ul { list-style: none; }
 img { display: block; width: 100%; }
 
 /* 3. ESTRUCTURA: ancho entre 1000px y 2000px (unidades absolutas) */
-.wrapper {  /* [25% Responsive] min-width 1000px: layout fijo pedido; provoca scroll horizontal en movil. */
+.wrapper {  /* [Responsive] min-width 1000px: layout fijo pedido; provoca scroll horizontal en movil. */
     min-width: 1000px;
     max-width: 2000px;
     margin: 0 auto;
     min-height: 100vh;
     background: var(--white);
-    display: flex;  /* [25% Tecnologias] Flexbox en columna dentro del wrapper. */
+    display: flex;  /* [Tecnologias] Flexbox en columna dentro del wrapper. */
     flex-direction: column;
 }
 
-.content {  /* [25% Tecnologias] .content reparte main y aside con Flexbox. */
-    flex: 1;                 /* empuja el footer abajo · [25% Tecnologias] flex:1 empuja el footer al fondo. */
+.content {  /* [Tecnologias] .content reparte main y aside con Flexbox. */
+    flex: 1;                 /* empuja el footer abajo · [Tecnologias] flex:1 empuja el footer al fondo. */
     display: flex;
     gap: 40px;
     padding: 40px 60px;
 }
 
 /* 4. CABECERA Y MENÚ */
-.header {  /* [25% Funcionalidades] Cabecera con display:flex. */
+.header {  /* [Funcionalidades] Cabecera con display:flex. */
     display: flex;
     justify-content: space-between;
     align-items: center;
     height: 60px;
     padding: 0 60px;
     border-bottom: 1px solid var(--border);
-    position: sticky;  /* [25% Funcionalidades] position:sticky: se queda arriba sin salir del flujo. */
+    position: sticky;  /* [Funcionalidades] position:sticky: se queda arriba sin salir del flujo. */
     top: 0;
     background: var(--white);
     z-index: 10;
@@ -54,12 +54,12 @@ img { display: block; width: 100%; }
 .logo { font-size: 1.25rem; font-weight: 600; }
 .logo i { color: var(--accent); }
 
-.menu { display: flex; gap: 2rem; }  /* [25% Tecnologias] Menu en fila con Flexbox. */
-.menu > li { position: relative; padding: 20px 0; }  /* [25% Tecnologias] position:relative: contexto del submenu absolute. */
+.menu { display: flex; gap: 2rem; }  /* [Tecnologias] Menu en fila con Flexbox. */
+.menu > li { position: relative; padding: 20px 0; }  /* [Tecnologias] position:relative: contexto del submenu absolute. */
 .menu a { font-size: 0.9rem; }
 .menu a:hover { color: var(--accent); }
 
-.submenu {  /* [25% Funcionalidades] Submenu fuera del flujo con position:absolute. */
+.submenu {  /* [Funcionalidades] Submenu fuera del flujo con position:absolute. */
     position: absolute;
     top: 100%;
     left: 0;
@@ -69,11 +69,11 @@ img { display: block; width: 100%; }
     border: 1px solid var(--border);
     border-radius: 8px;
     box-shadow: var(--shadow);
-    opacity: 0;  /* [25% Funcionalidades] Oculto con opacity y visibility. */
+    opacity: 0;  /* [Funcionalidades] Oculto con opacity y visibility. */
     visibility: hidden;
     transition: all 0.3s ease;
 }
-.menu li:hover .submenu { opacity: 1; visibility: visible; }  /* [25% Funcionalidades] Solo :hover. Arreglo de teclado: anadir .menu li:focus-within .submenu. */
+.menu li:hover .submenu { opacity: 1; visibility: visible; }  /* [Funcionalidades] Solo :hover. Arreglo de teclado: anadir .menu li:focus-within .submenu. */
 .submenu a { display: block; padding: 0.6rem 1.2rem; }
 .submenu a:hover { background: var(--bg); }
 
@@ -81,7 +81,7 @@ img { display: block; width: 100%; }
 .header-icons a:hover { color: var(--accent); }
 
 /* 5. CONTENIDO PRINCIPAL (unidades relativas en los elementos) */
-.main { flex: 1; display: flex; flex-direction: column; gap: 40px; }  /* [25% Tecnologias] .main en columna: hero y tarjetas apiladas. */
+.main { flex: 1; display: flex; flex-direction: column; gap: 40px; }  /* [Tecnologias] .main en columna: hero y tarjetas apiladas. */
 
 .hero {
     display: flex;
@@ -105,10 +105,10 @@ img { display: block; width: 100%; }
 .btn:hover { background: var(--accent-hover); }
 
 /* Artículos repetidos */
-.cards { display: flex; gap: 2rem; }  /* [25% Tecnologias] .cards: tres tarjetas en fila; gap reparte el espacio. */
+.cards { display: flex; gap: 2rem; }  /* [Tecnologias] .cards: tres tarjetas en fila; gap reparte el espacio. */
 
 .card {
-    flex: 1;  /* [25% Tecnologias] flex:1 iguala el ancho de las tres tarjetas. */
+    flex: 1;  /* [Tecnologias] flex:1 iguala el ancho de las tres tarjetas. */
     background: var(--white);
     border-radius: 16px;
     overflow: hidden;
@@ -122,7 +122,7 @@ img { display: block; width: 100%; }
 .card-text p { color: var(--muted); }
 
 /* 6. ASIDE */
-.aside {  /* [25% Estetica] Aside de 280px fijo a la derecha. */
+.aside {  /* [Estetica] Aside de 280px fijo a la derecha. */
     width: 280px;
     align-self: flex-start;
     padding: 1.5rem;
@@ -139,7 +139,7 @@ img { display: block; width: 100%; }
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 30px 100px 30px 60px;   /* deja hueco al botón fijo · [25% Funcionalidades] 100px a la derecha para que el boton fijo no tape el footer. */
+    padding: 30px 100px 30px 60px;   /* deja hueco al botón fijo · [Funcionalidades] 100px a la derecha para que el boton fijo no tape el footer. */
     background: var(--bg);
     border-top: 1px solid var(--border);
     color: var(--muted);
@@ -148,14 +148,14 @@ img { display: block; width: 100%; }
 .social a:hover { color: var(--accent); }
 
 /* 8. ELEMENTO FIJO esquina inferior derecha */
-.btn-top {  /* [25% Funcionalidades] position:fixed: boton flotante siempre visible. */
+.btn-top {  /* [Funcionalidades] position:fixed: boton flotante siempre visible. */
     position: fixed;
     bottom: 20px;
     right: 20px;
     display: flex;
     justify-content: center;
     align-items: center;
-    width: 3rem;  /* [25% Estetica] 3rem y border-radius 50%: boton circular. */
+    width: 3rem;  /* [Estetica] 3rem y border-radius 50%: boton circular. */
     height: 3rem;
     background: var(--accent);
     color: var(--white);
@@ -166,22 +166,22 @@ img { display: block; width: 100%; }
 
 /* MAPA DE LA RUBRICA · technova/css/styles.css
 ====================================================================
-25 % Tecnologias y calidad tecnica
+Tecnologias y calidad tecnica
   · Variables CSS: 2-12 (9 tokens).
   · Reset propio + Normalize: 15-20.
   · Flexbox: 33-38, 84, 108-111.
   · Unidades: rem en tipografia y espaciados (54-60, 86-105);
     px en estructura, bordes y sombras (23-31, 41-46).
-25 % Funcionalidades y requisitos
+Funcionalidades y requisitos
   · Submenu: 62-78. Solo :hover; para teclado falta :focus-within.
   · Header sticky: 41-52.
   · Boton fijo: 151-164. Hueco del footer: 142.
-25 % Estetica, usabilidad y responsive
+Estetica, usabilidad y responsive
   · Paleta y tipografia: 2-12. Tarjetas: 108-122.
   · Aviso: min-width 1000px (24) produce scroll horizontal en movil.
-10 % GitHub y documentacion
+GitHub y documentacion
   · El CSS esta comentado por bloques numerados del 1 al 8.
-15 % Defensa y comprension
+Defensa y comprension
   · Explicar eje principal, flex:1 y la diferencia entre sticky y
     fixed mientras se senalan las lineas.
 ====================================================================

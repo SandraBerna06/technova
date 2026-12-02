@@ -33,11 +33,11 @@ technova/
 
 | Criterio | Donde se demuestra |
 |---|---|
-| Tecnologias y calidad tecnica (25 %) | HTML semantico en `index.html:24-98`; variables en `css/styles.css:2-12`; Flexbox en `33-38`, `84` y `108-111`. |
-| Funcionalidades y requisitos (25 %) | Submenu en `index.html:31-35` y `css/styles.css:62-78`; header sticky en `41-52`; boton fijo en `151-164`. |
-| Estetica, usabilidad y responsive (25 %) | Paleta y tipografia en `css/styles.css:2-12`; tarjetas en `108-122`; aviso: el layout es fijo por enunciado y no hay media queries. |
-| GitHub y documentacion (10 %) | Este README, `design.md` y el despliegue en GitHub Pages. |
-| Defensa y comprension (15 %) | Explicar Flexbox, `flex:1`, `box-sizing` y la diferencia entre `sticky` y `fixed`. |
+| Tecnologias y calidad tecnica | HTML semantico en `index.html:24-98`; variables en `css/styles.css:2-12`; Flexbox en `33-38`, `84` y `108-111`. |
+| Funcionalidades y requisitos | Submenu en `index.html:31-35` y `css/styles.css:62-78`; header sticky en `41-52`; boton fijo en `151-164`. |
+| Estetica, usabilidad y responsive | Paleta y tipografia en `css/styles.css:2-12`; tarjetas en `108-122`; aviso: el layout es fijo por enunciado y no hay media queries. |
+| GitHub y documentacion | Este README, `design.md` y el despliegue en GitHub Pages. |
+| Defensa y comprension | Explicar Flexbox, `flex:1`, `box-sizing` y la diferencia entre `sticky` y `fixed`. |
 
 > Demo en 90 segundos: scroll para el header sticky, hover en Productos para el
 > submenu, cambio de `--accent` en DevTools y bajada al footer para el boton fijo.
