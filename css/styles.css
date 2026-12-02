@@ -163,30 +163,3 @@ img { display: block; width: 100%; }
     box-shadow: var(--shadow);
 }
 .btn-top:hover { background: var(--accent-hover); }
-
-/* MAPA DE LA RUBRICA · technova/css/styles.css
-====================================================================
-Tecnologias y calidad tecnica
-  · Variables CSS: 2-12 (9 tokens).
-  · Reset propio + Normalize: 15-20.
-  · Flexbox: 33-38, 84, 108-111.
-  · Unidades: rem en tipografia y espaciados (54-60, 86-105);
-    px en estructura, bordes y sombras (23-31, 41-46).
-Funcionalidades y requisitos
-  · Submenu: 62-78. Solo :hover; para teclado falta :focus-within.
-  · Header sticky: 41-52.
-  · Boton fijo: 151-164. Hueco del footer: 142.
-Estetica, usabilidad y responsive
-  · Paleta y tipografia: 2-12. Tarjetas: 108-122.
-  · Aviso: min-width 1000px (24) produce scroll horizontal en movil.
-GitHub y documentacion
-  · El CSS esta comentado por bloques numerados del 1 al 8.
-Defensa y comprension
-  · Explicar eje principal, flex:1 y la diferencia entre sticky y
-    fixed mientras se senalan las lineas.
-====================================================================
-ARREGLO OPCIONAL (5 min) al final del archivo:
-  @media (max-width: 1000px) { .wrapper { min-width: 0; }
-    .content { flex-direction: column; } .cards { flex-direction: column; }
-    .aside { width: 100%; } }
-  .menu li:focus-within .submenu { opacity: 1; visibility: visible; } */
